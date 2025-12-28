@@ -1,0 +1,79 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo.lock (descomentar si es una librería)
+# Cargo.lock
+
+# Build artifacts
+debug/
+target/
+Cargo.lock
+
+# Test scripts (no necesarios en GitHub)
+test_*.bat
+*.bat
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Archivos temporales de Windows
+*.tmp
+*.temp
+*.log
+
+# Archivos temporales de compilación
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Archivos de respaldo
+*.bak
+*.backup
+*~
+
+# Archivos de profiling y debugging
+flamegraph.svg
+perf.data
+perf.data.old
+
+# Archivos de testing local
+/tmp/
+/temp/
+
+# Informes de fase (descomentar para NO subirlos)
+# INFORME_FASE*.md
+
+# Archivos de documentación temporal
+VISUAL_IMPROVEMENTS.md
+DELIVERABLES.md
+BUGFIX_*.md
+GITHUB_CHECKLIST.md
+
+# Configuración local de Claude Code
+.claude/
+
+# Archivo de requisitos inicial (ya está en los informes)
+requerimientos.txt
+
+# Exports generados por la aplicación
+datarat_export.csv
+*_export.csv
